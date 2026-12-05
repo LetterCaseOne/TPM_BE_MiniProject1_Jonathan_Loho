@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Peminjaman Alat Lab</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>Peminjaman Alat Lab</h1>
+
+  <!-- FORM -->
+  <h2>Form Peminjaman</h2>
+  <form id="loan-form" novalidate>
+    <div>
+      <label for="nama">Nama peminjam</label>
+      <input type="text" id="nama" name="nama">
+    </div>
+
+    <div>
+      <label for="alat">Alat</label>
+      <select id="alat" name="alat"></select>
+    </div>
+
+    <div>
+      <label for="jumlah">Jumlah</label>
+      <input type="number" id="jumlah" name="jumlah" min="1" value="1">
+    </div>
+
+    <div>
+      <label for="tanggalKembali">Tanggal kembali</label>
+      <input type="date" id="tanggalKembali" name="tanggalKembali">
+    </div>
+
+    <ul id="error-list"></ul>
+
+    <button type="submit" id="submit-btn">Simpan</button>
+    <button type="button" id="cancel-btn" hidden>Batal edit</button>
+    <p id="message"></p>
+  </form>
+
+  <!-- DAFTAR DATA -->
+  <h2>Daftar Peminjaman</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>No</th>
+        <th>Nama</th>
+        <th>Alat</th>
+        <th>Jumlah</th>
+        <th>Tanggal kembali</th>
+        <th>Status</th>
+        <th>Aksi</th>
+      </tr>
+    </thead>
+    <tbody id="loan-body"></tbody>
+  </table>
+
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>

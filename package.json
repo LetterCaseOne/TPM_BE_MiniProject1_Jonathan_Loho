@@ -1,0 +1,10 @@
+{
+  "name": "tpm-be-miniproject1-peminjaman-alat-lab",
+  "version": "1.0.0",
+  "description": "Aplikasi sederhana peminjaman alat lab (HTML + Vanilla JavaScript ES Modules)",
+  "type": "module",
+  "scripts": {
+    "start": "npx http-server . -p 5500 -c-1"
+  },
+  "license": "ISC"
+}
