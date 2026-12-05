@@ -2,8 +2,6 @@
 
 Mini Project 1 - Back End. Aplikasi sederhana untuk mencatat peminjaman alat laboratorium kampus.
 
-> Ganti `NAMA` dan `KELAS` pada nama folder/repository: `TPM_BE_MiniProject1_[NAMA]_[KELAS]`.
-
 ## Tema
 Manajemen peminjaman alat lab kampus.
 
